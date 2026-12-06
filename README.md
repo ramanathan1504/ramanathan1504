@@ -1,6 +1,6 @@
 ### Hi, I'm Ramanathan Muthu 👋
 
-**Senior Java Engineer · Open Source Developer · Apache Log4j Committer**
+**Senior Java Engineer · Apache Log4j Committer · Logging & Performance · Open Source Developer**
 
 I help teams build reliable, fast and secure logging in Java, from Spring Boot apps to the Log4j library itself.
 
@@ -19,7 +19,7 @@ I help teams build reliable, fast and secure logging in Java, from Spring Boot a
 
 ### Other open source
 
-Spring Kafka · JReleaser · Canonical openssl-fips-java · AWS Lambda Java · Micrometer Tracing
+JReleaser · Canonical openssl-fips-java · Micrometer Tracing
 
 ### Open source contract work
 

@@ -1,37 +1,41 @@
-<h1 align="left">Hi, I'm Ramanathan Muthu 👋</h1>
+### Hi, I'm Ramanathan Muthu 👋
 
-<h3 align="left"> Apache Log4j Committer · Infrastructure & Performance Engineer · Distributed Systems Engineer </h3>
+**Senior Java Engineer · Open Source Developer · Apache Log4j Committer**
 
-I maintain the logging library that a large share of the Java ecosystem runs on, and I work on making JVM backends fast, concurrent and reliable.
+I help teams build reliable, fast and secure logging in Java, from Spring Boot apps to the Log4j library itself.
 
-<p align="left">
-  <a href="https://github.com/sponsors/ramanathan1504"><img src="https://img.shields.io/badge/Sponsor-❤-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor"></a>
-  <a href="https://people.apache.org/phonebook.html?uid=ramanathan"><img src="https://img.shields.io/badge/ASF-Committer-D22128?style=flat-square&logo=apache&logoColor=white" alt="ASF Committer"></a>
-  <a href="mailto:ramanathan@apache.org"><img src="https://img.shields.io/badge/ramanathan%40apache.org-555?style=flat-square&logo=apache&logoColor=white" alt="Apache Email"></a>
-  <a href="mailto:ramanathanbscmca@gmail.com"><img src="https://img.shields.io/badge/Gmail-ramanathanbscmca-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://linkedin.com/in/ramanathan1504"><img src="https://img.shields.io/badge/LinkedIn-ramanathan1504-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+- 🥇 **#1 contributor to Apache Log4j in 2026** with 1,152 contributions ([LFX Insights Wrapped](https://insights.linuxfoundation.org/wrapped/apache-logging-log4j2))
+- 🔑 Apache Log4j committer since May 2026, contributor since July 2025
+- 🛡️ Member of the Apache Logging Services security team
+- 🚀 Release manager for Log4j 2.25.5, 2.25.6 and 2.26.1
+- ☕ 8 years of production Java and Spring Boot experience
 
----
+### What I work on
 
-## 🪵 Apache Log4j at a glance
+- Log4j 2.x maintenance and the upcoming **Log4j 3.x**
+- Logging performance: async logging, throughput, no silent loss of log events
+- Structured logging and observability: JSON, ECS, OpenTelemetry
+- Security logging and hardening
 
-<p align="left">
-  <a href="https://github.com/apache/logging-log4j2/issues?q=is%3Apr%20author%3Aramanathan1504%20is%3Amerged"><img src="https://img.shields.io/github/issues-search/apache/logging-log4j2?query=is%3Apr%20author%3Aramanathan1504%20is%3Amerged&label=merged%20PRs&style=flat-square&color=2ea44f" alt="Merged PRs"></a>
-  <a href="https://github.com/apache/logging-log4j2/commits/2.x/?author=ramanathan1504"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Framanathan1504%2Framanathan1504%2Fmain%2Fstats%2Fauthored.json&style=flat-square" alt="Commits authored"></a>
-  <a href="https://github.com/search?q=repo%3Aapache%2Flogging-log4j2%20%22co-authored-by%3A%20ramanathan%22%20-author%3Aramanathan1504&type=commits"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Framanathan1504%2Framanathan1504%2Fmain%2Fstats%2Fcoauthored.json&style=flat-square" alt="Co-authored commits"></a>
-  <a href="https://github.com/apache/logging-log4j2/issues?q=is%3Apr%20reviewed-by%3Aramanathan1504%20-author%3Aramanathan1504"><img src="https://img.shields.io/github/issues-search/apache/logging-log4j2?query=is%3Apr%20reviewed-by%3Aramanathan1504%20-author%3Aramanathan1504&label=others%27%20PRs%20reviewed&style=flat-square&color=0969da" alt="Other contributors' PRs reviewed"></a>
-  <a href="https://github.com/apache/logging-log4j2/issues?q=is%3Aissue%20author%3Aramanathan1504"><img src="https://img.shields.io/github/issues-search/apache/logging-log4j2?query=is%3Aissue%20author%3Aramanathan1504&label=issues%20opened&style=flat-square&color=6e7781" alt="Issues opened"></a>
-  <a href="https://github.com/apache/logging-log4j2/releases"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Framanathan1504%2Framanathan1504%2Fmain%2Fstats%2Freleases.json&style=flat-square" alt="Releases managed"></a>
-  <a href="https://insights.linuxfoundation.org/project/apache-logging-log4j2/contributors"><img src="https://img.shields.io/badge/LFX%20Insights-Log4j%20activity-003366?style=flat-square&logo=linuxfoundation&logoColor=white" alt="LFX Insights"></a>
-</p>
+### Other open source
 
+Spring Kafka · JReleaser · Canonical openssl-fips-java · AWS Lambda Java · Micrometer Tracing
 
-- 🚀 **Releases**: shipped [2.26.1](https://github.com/apache/logging-log4j2/releases/tag/rel%2F2.26.1) and [2.25.5](https://github.com/apache/logging-log4j2/releases/tag/rel%2F2.25.5) to Maven Central in the same week. 
-- 🛡️ **Security team**: member of the Apache Logging Services security team (`security@logging.apache.org`), working on vulnerability triage.
+### Open source contract work
 
----
+Available for **remote open source contract and consulting work**:
 
-<p align="left">
-  💖 If Log4j keeps your services running, consider <a href="https://github.com/sponsors/ramanathan1504"><b>sponsoring my open source work</b></a>.
-</p>
+- Maintenance, features and security fixes in Java open source projects your company depends on
+- Java and Spring Boot backend development
+- Log4j migration and upgrades (Log4j 1, Logback or older 2.x → current)
+- Logging performance tuning
+- Structured logging and observability setup
+- Security logging for the EU Cyber Resilience Act
+
+📫 ramanathanbscmca@gmail.com · [LinkedIn](https://www.linkedin.com/in/ramanathan1504)
+
+### Support my work
+
+If your company relies on Log4j, please consider [sponsoring my maintenance work](https://github.com/sponsors/ramanathan1504). 💛
+
+**Links:** [My merged Log4j PRs](https://github.com/apache/logging-log4j2/pulls?q=is%3Apr+author%3Aramanathan1504+is%3Amerged) · [Log4j releases](https://github.com/apache/logging-log4j2/releases) · [LFX Insights](https://insights.linuxfoundation.org/project/apache-logging-log4j2/contributors)

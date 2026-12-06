@@ -5,7 +5,7 @@
     "role": "maintainer",
     "name": "Ramanathan Muthu",
     "email": "ramanathan@apache.org",
-    "description": "Apache Committer and Security Team member for Apache Logging Services. Release coordinator and maintainer of the Log4j 2.x line, working on the upcoming Log4j 3.x release. Java core libraries and performance engineer focused on benchmarking, security triage and long-term maintenance of logging infrastructure. Based in Madurai, India.",
+    "description": "Apache Committer and Security Team member for Apache Logging Services, and the #1 contributor to Apache Log4j in 2026 (1,152 contributions, LFX Insights). Release coordinator and maintainer of the Log4j 2.x line, working on the upcoming Log4j 3.x release. Java core libraries and performance engineer focused on benchmarking, security triage and long-term maintenance of logging infrastructure. Based in Madurai, India.",
     "webpageUrl": {
       "url": "https://github.com/ramanathan1504"
     }
@@ -40,9 +40,27 @@
         "type": "payment-provider",
         "address": "https://github.com/sponsors/ramanathan1504",
         "description": "Sponsor via GitHub Sponsors."
+      },
+      {
+        "guid": "bank-india",
+        "type": "bank",
+        "address": "",
+        "description": "Bank transfer to an Indian bank account. Details shared privately on request."
       }
     ],
     "plans": [
+      {
+        "guid": "log4j-maintenance-2027",
+        "status": "active",
+        "name": "Apache Log4j maintenance stipend, 12 months (2027)",
+        "description": "Ongoing maintenance of Apache Log4j by an India-based committer and the project's #1 contributor in 2026. Covers: triaging issues and reviewing pull requests, fixing bugs, preparing regular 2.x bug-fix and security releases as release manager, handling security reports as a member of the Apache Logging Services security team, and keeping dependencies and CI up to date.",
+        "amount": 700000,
+        "currency": "INR",
+        "frequency": "yearly",
+        "channels": [
+          "bank-india"
+        ]
+      },
       {
         "guid": "monthly-support",
         "status": "active",

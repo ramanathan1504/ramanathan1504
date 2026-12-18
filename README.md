@@ -1,6 +1,6 @@
 ### Hi, I'm Ramanathan Muthu 👋
 
-**Senior Java Engineer · Apache Log4j Committer · Logging & Performance · Open Source Developer**
+**Senior Java Engineer · Apache Logging Service PMC (log4j) · Open Source Developer**
 
 I help teams build reliable, fast and secure logging in Java, from Spring Boot apps to the Log4j library itself. Based in Madurai, Tamil Nadu, India, working remotely.
 

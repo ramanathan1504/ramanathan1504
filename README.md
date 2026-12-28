@@ -8,7 +8,7 @@ I help teams build reliable, fast and secure logging in Java, from Spring Boot a
 - 🔑 Apache Log4j committer since May 2026, contributor since July 2025
 - 🛡️ Member of the Apache Logging Services security team
 - 🚀 Release manager for Log4j 2.25.5, 2.25.6 and 2.26.1
-- ☕ 8 years of production Java and Spring Boot experience
+- ☕ 8 years of Java and Spring Boot experience
 
 ### What I work on
 

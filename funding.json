@@ -49,20 +49,8 @@
         "guid": "log4j-release-management-12-months",
         "status": "active",
         "name": "Log4j release management, 12 months",
-        "description": "Release management for 3 planned Apache Log4j releases over 12 months, subject to Apache PMC votes: preparing and testing release candidates, running the release vote, publishing to Maven Central, release notes, and maintaining the release build and CI. I coordinated releases 2.26.1 and 2.25.5.",
+        "description": "Release management for 4 planned Apache Log4j releases over 12 months, subject to Apache PMC votes: preparing and testing release candidates, running the release vote, publishing to Maven Central, release notes, and maintaining the release build and CI. I coordinated releases 2.26.1 and 2.25.5.",
         "amount": 10000,
-        "currency": "USD",
-        "frequency": "one-time",
-        "channels": [
-          "github-sponsors"
-        ]
-      },
-      {
-        "guid": "one-time-support",
-        "status": "active",
-        "name": "Log4j 2.x maintenance, 12 months",
-        "description": "12 months of Apache Log4j 2.x maintenance: bug fixes, PR reviews and issue triage. Already requested from FOSS United.",
-        "amount": 8000,
         "currency": "USD",
         "frequency": "one-time",
         "channels": [
@@ -74,7 +62,7 @@
         "status": "active",
         "name": "Log4j 3.x development, monthly",
         "description": "Monthly sponsorship for Apache Log4j 3.x development: porting changes from 2.x to 3.x, testing and benchmarking.",
-        "amount": 1440,
+        "amount": 1500,
         "currency": "USD",
         "frequency": "monthly",
         "channels": [

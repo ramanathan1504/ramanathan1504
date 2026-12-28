@@ -50,7 +50,7 @@
         "status": "active",
         "name": "Log4j release management, 12 months",
         "description": "Release management for 4 planned Apache Log4j releases over 12 months, subject to Apache PMC votes: preparing and testing release candidates, running the release vote, publishing to Maven Central, release notes, and maintaining the release build and CI. I coordinated releases 2.26.1 and 2.25.5.",
-        "amount": 15000,
+        "amount": 10000,
         "currency": "USD",
         "frequency": "one-time",
         "channels": [

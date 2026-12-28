@@ -24,6 +24,8 @@
         "spdx:Apache-2.0"
       ],
       "tags": [
+        "open source",
+        "log4j",
         "java",
         "logging",
         "observability",
@@ -49,23 +51,11 @@
     ],
     "plans": [
       {
-        "guid": "log4j-maintenance-2027",
-        "status": "active",
-        "name": "Apache Log4j maintenance stipend, 12 months (2027)",
-        "description": "Ongoing maintenance of Apache Log4j by an India-based committer and the project's #1 contributor in 2026. Covers: triaging issues and reviewing pull requests, fixing bugs, preparing regular 2.x bug-fix and security releases as release manager, handling security reports as a member of the Apache Logging Services security team, and keeping dependencies and CI up to date.",
-        "amount": 700000,
-        "currency": "INR",
-        "frequency": "yearly",
-        "channels": [
-          "bank-india"
-        ]
-      },
-      {
         "guid": "monthly-support",
         "status": "active",
         "name": "Monthly support",
         "description": "Recurring sponsorship of any amount supporting ongoing open source maintenance.",
-        "amount": 0,
+        "amount": 650,
         "currency": "USD",
         "frequency": "monthly",
         "channels": [
@@ -77,7 +67,7 @@
         "status": "active",
         "name": "One-time support",
         "description": "A one-time contribution of any amount.",
-        "amount": 0,
+        "amount": 8000,
         "currency": "USD",
         "frequency": "one-time",
         "channels": [

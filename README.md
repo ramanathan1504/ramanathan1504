@@ -4,7 +4,6 @@
 
 I help teams build reliable, fast and secure logging in Java, from Spring Boot apps to the Log4j library itself. Based in Madurai, Tamil Nadu, India, working remotely.
 
-- 🥇 **#1 contributor to Apache Log4j in 2026** with 1,152 contributions ([LFX Insights Wrapped](https://insights.linuxfoundation.org/wrapped/apache-logging-log4j2))
 - 🔑 Apache Log4j committer since May 2026, contributor since July 2025
 - 🛡️ Member of the Apache Logging Services security team
 - 🚀 Release manager for Log4j 2.25.5, 2.25.6 and 2.26.1

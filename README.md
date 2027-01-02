@@ -31,7 +31,7 @@ Available for **remote open source contract and consulting work**:
 - Structured logging and observability setup
 - Security logging for the EU Cyber Resilience Act
 
-📫 ramanathanbscmca@gmail.com · [LinkedIn](https://www.linkedin.com/in/ramanathan1504)
+📫  ramanathan@logline.co.in · [logline.co.in](https://logline.co.in) · [LinkedIn](https://www.linkedin.com/in/ramanathan1504)
 
 ### Support my work
 

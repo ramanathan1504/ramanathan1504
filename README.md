@@ -1,35 +1,40 @@
-## Hi, I'm Ramanathan Muthu 👋
+### Hi, I'm Ramanathan Muthu 👋
 
-**Open Source Developer · Apache Logging Service PMC · log4j · Java** from Madurai, Tamil Nadu, India.
+**Open Source Developer · Apache Logging Service PMC · log4j · Java**
 
-I'm a Log4j release manager and a member of the **Apache Logging Services security team**.
+I help teams build reliable, fast and secure logging in Java, from Spring Boot apps to the Log4j library itself. Based in Madurai, Tamil Nadu, India, working remotely.
+
+- 🔑 Apache Log4j committer since May 2026, contributor since July 2025
+- 🛡️ Member of the Apache Logging Services security team
+- 🚀 Log4j release manager
+- ☕ 8 years of Java and Spring Boot experience
 
 ### What I work on
 
-- **Log4j 2.x maintenance:** bug fixes, reviews, releases and security triage
-- **Log4j 3.x:** the next major version
-- **Performance and reliability:** no silent loss of log events
-- **Security hardening**
-- **Observability:** structured logging (JSON, ECS) and OpenTelemetry
+- Log4j 2.x maintenance and the upcoming **Log4j 3.x**
+- Logging performance: async logging, throughput, no silent loss of log events
+- Structured logging and observability: JSON, ECS, OpenTelemetry
+- Security logging and hardening
 
-### Why sponsor
+### Other open source
 
-Log4j runs inside a huge share of the world's Java applications, but its maintenance depends on a few people's time. Your sponsorship lets me keep giving it the time it needs.
+JReleaser · Canonical openssl-fips-java · Micrometer Tracing
 
-### What sponsors get
+### Open source contract work
 
-- A short **quarterly update** on my Log4j work
-- Company sponsors are acknowledged on my [GitHub profile](https://github.com/ramanathan1504) and [personal site](https://logline.co.in)
+Available for **remote contract and consulting work** in Java, Spring Boot and open source, through my company, Logline:
 
-### Need more than sponsorship?
+- Maintenance, features and security fixes in Java open source projects your company depends on
+- Java and Spring Boot backend development
+- Log4j migration and upgrades (Log4j 1, Logback or older 2.x → current)
+- Logging performance tuning
+- Structured logging and observability setup
+- Security logging for the EU Cyber Resilience Act
 
-I take remote contract work in Java, Spring Boot and open source through my company, Logline. See [Services](https://logline.co.in/services/) or write to ramanathan@logline.co.in.
+📫  ramanathan@logline.co.in · [logline.co.in](https://logline.co.in) · [LinkedIn](https://www.linkedin.com/in/ramanathan1504)
 
-### See my work
+### Support my work
 
-- [My merged Log4j PRs](https://github.com/apache/logging-log4j2/pulls?q=is%3Apr+author%3Aramanathan1504+is%3Amerged)
-- [Log4j releases](https://github.com/apache/logging-log4j2/releases)
-- [LFX Insights contributors](https://insights.linuxfoundation.org/project/apache-logging-log4j2/contributors)
-- [log4j-fix-lab](https://github.com/loglinedev/log4j-fix-lab): runnable reproductions of Log4j bugs and fixes
+If your company relies on Log4j, please consider [sponsoring my maintenance work](https://github.com/sponsors/ramanathan1504). 💛
 
----
+**Links:** [My merged Log4j PRs](https://github.com/apache/logging-log4j2/pulls?q=is%3Apr+author%3Aramanathan1504+is%3Amerged) · [Log4j releases](https://github.com/apache/logging-log4j2/releases) · [log4j-fix-lab](https://github.com/loglinedev/log4j-fix-lab) · [LFX Insights](https://insights.linuxfoundation.org/project/apache-logging-log4j2/contributors)

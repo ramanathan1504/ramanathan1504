@@ -31,7 +31,7 @@ Available for **remote contract and consulting work** in Java, Spring Boot and o
 - Structured logging and observability setup
 - Security logging for the EU Cyber Resilience Act
 
-📫  ramanathan@logline.co.in · [logline.co.in](https://logline.co.in) · [LinkedIn](https://www.linkedin.com/in/ramanathan1504)
+📫  ramanathan@logline.co.in · [logline.co.in](https://logline.co.in) · [Blog](https://logline.co.in/blog/) · [dev.to](https://dev.to/ramanathan) · [LinkedIn](https://www.linkedin.com/in/ramanathan1504) · [X](https://x.com/ramanathan1504) · [Bluesky](https://bsky.app/profile/ramanathan1504.bsky.social) · [Mastodon](https://mastodon.social/@ramanathan1504) · [Discord](https://discord.com/users/1578689158564675643)
 
 ### Support my work
 
